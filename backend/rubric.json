@@ -1,0 +1,38 @@
+{
+  "rubric": {
+    "title": "Fellow Performance Rubric",
+    "scale": "1-10",
+    "levels": {
+      "1-2": {
+        "label": "Not Functional",
+        "description": "Fellow is not showing up or not engaging. Supervisor has serious concerns. Fellow is disruptive or completely passive."
+      },
+      "3-4": {
+        "label": "Below Expectations",
+        "description": "Fellow is present but not productive. Completes tasks when told but shows no initiative. Supervisor is frustrated. No systems thinking evident."
+      },
+      "5-6": {
+        "label": "Meets Basic Expectations",
+        "description": "Fellow is reliable and doing the job. Gets tasks done. Supervisor is neutral-to-positive. Some initiative but limited systems impact."
+      },
+      "7-8": {
+        "label": "Strong Performer",
+        "description": "Fellow is proactive, has built trust, is diagnosing problems independently, and has created at least one visible system or process improvement. Supervisor speaks positively and specifically."
+      },
+      "9-10": {
+        "label": "Exceptional",
+        "description": "Fellow is operating like a junior consultant. Supervisor says the Fellow has changed how they think about the business. Clear evidence of systems built, team adoption, and measurable impact."
+      }
+    },
+    "dimensions": [
+      "Reliability and attendance",
+      "Task completion and follow-through",
+      "Initiative and proactiveness",
+      "Systems building and process improvement",
+      "Team integration and trust",
+      "Communication with supervisor",
+      "Problem diagnosis and analytical thinking",
+      "Business impact and KPI movement"
+    ]
+  }
+}
